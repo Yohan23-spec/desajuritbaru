@@ -44,6 +44,8 @@ Masuk lewat SSH:
 ssh <nama-akun>@ssh-<nama-akun>.alwaysdata.net
 ```
 
+Jika user SSH belum tersedia, buat dulu di **Remote access → SSH/SFTP** pada panel alwaysdata.
+
 Lalu:
 
 ```bash
@@ -138,7 +140,7 @@ Catatan: jangan menjalankan `php artisan route:cache`, karena `routes/web.php` m
 ## 7. HTTPS
 
 1. Buka **Web → Sites → site Anda → SSL**.
-2. Aktifkan **Let's Encrypt** dan tunggu sampai sertifikat aktif.
+2. Aktifkan **Let's Encrypt** dan opsi **Redirect HTTP to HTTPS**, lalu tunggu sampai sertifikat aktif.
 3. Pastikan `APP_URL` memakai `https://` dan `SESSION_SECURE_COOKIE=true`.
 4. Jika SSL belum aktif tetapi Anda ingin menguji login lewat HTTP, set `SESSION_SECURE_COOKIE=false` sementara, lalu kembalikan ke `true` setelah HTTPS aktif.
 
