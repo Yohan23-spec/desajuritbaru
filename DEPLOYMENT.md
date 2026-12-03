@@ -203,7 +203,7 @@ Unduh backup secara berkala. Jangan commit file backup ke GitHub.
 - Subdomain hanya `*.alwaysdata.net`; domain kustom memerlukan pengaturan DNS.
 - Pengiriman email tidak dipakai (`MAIL_MAILER=log`).
 - Tidak ada worker queue; aplikasi memakai `QUEUE_CONNECTION=sync`.
-- Paket Free ditujukan untuk penggunaan non-komersial. Baca ketentuan alwaysdata sebelum dipakai jangka panjang.
+- Paket Free ditujukan untuk kebutuhan personal, tersedia seumur hidup (0 €/bulan), dengan backup 3 hari. Baca ketentuan alwaysdata sebelum dipakai jangka panjang.
 
 ## 12. Troubleshooting
 
