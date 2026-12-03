@@ -1,0 +1,197 @@
+/* public/css/global.css */
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.625;
+}
+
+/* Tipografi Kustom: Outfit untuk Heading, Inter untuk Body */
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible,
+.focus-ring:focus-visible {
+  outline: 3px solid #14532D; /* Forest Green */
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 100;
+  border-radius: 9999px;
+  background: #ffffff;
+  padding: 0.75rem 1.25rem;
+  color: #111827;
+  font-weight: 600;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Navigasi */
+.nav-link {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+  color: #374151;
+  font-weight: 500;
+  transition: all 200ms ease;
+}
+
+.nav-link:hover {
+  background: rgba(22, 163, 74, 0.1);
+  color: #14532D;
+}
+
+/* Tombol (Bentuk Pill ala referensi) */
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px; /* Kapsul/Pill */
+  padding: 0.75rem 1.75rem;
+  text-align: center;
+  font-weight: 600;
+  transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;
+}
+
+.button-primary {
+  background: #F97316; /* Oranye Terang (Aksen) */
+  color: #ffffff;
+  box-shadow: 0 4px 14px 0 rgba(249, 115, 22, 0.2);
+}
+
+.button-primary:hover {
+  background: #EA580C;
+  transform: translateY(-2px);
+}
+
+.button-secondary {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.05);
+}
+
+.button-secondary:hover {
+  background: #F3F4F6;
+  transform: translateY(-2px);
+}
+
+/* Utilitas Animasi Dasar */
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.stagger-1 { animation-delay: 100ms; }
+.stagger-2 { animation-delay: 200ms; }
+.stagger-3 { animation-delay: 300ms; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}
+/* public/css/global.css */
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.625;
+}
+
+/* Tipografi Kustom */
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible,
+.focus-ring:focus-visible {
+  outline: 3px solid #115e59;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 100;
+  border-radius: 9999px;
+  background: #ffffff;
+  padding: 0.75rem 1.25rem;
+  color: #111827;
+  font-weight: 600;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}
